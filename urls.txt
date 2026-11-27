@@ -1,0 +1,10 @@
+https://python.org
+https://python.org
+https://pypi.org
+https://python.org
+https://djangoproject.com
+https://palletsprojects.com
+https://tiangolo.com
+https://numpy.org
+https://pydata.org
+https://scikit-learn.org

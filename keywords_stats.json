@@ -1,0 +1,34 @@
+{
+    "https://python.org": {
+        "python": 54,
+        "code": 5
+    },
+    "https://pypi.org": {
+        "python": 13,
+        "code": 2
+    },
+    "https://djangoproject.com": {
+        "python": 1,
+        "code": 3
+    },
+    "https://palletsprojects.com": {
+        "python": 1,
+        "code": 1
+    },
+    "https://tiangolo.com": {
+        "python": 0,
+        "code": 3
+    },
+    "https://numpy.org": {
+        "python": 9,
+        "code": 5
+    },
+    "https://pydata.org": {
+        "python": 0,
+        "code": 3
+    },
+    "https://scikit-learn.org": {
+        "python": 1,
+        "code": 0
+    }
+}
